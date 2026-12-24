@@ -4,7 +4,7 @@
 
 - 🌱 I’m currently learning Searching Algorithms, Django and React
 - 🎓 Studying computer science at University of Macedonia
-- 📫 How to reach me **billtsol@protonmail.com**
+- 📫 How to reach me **billtsol1@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
